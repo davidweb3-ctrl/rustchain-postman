@@ -1,0 +1,83 @@
+{
+  "info": {
+    "_postman_id": "rustchain-api-v1",
+    "name": "RustChain API",
+    "description": "Postman collection for RustChain API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://rustchain.org/health",
+          "protocol": "https",
+          "host": ["rustchain", "org"],
+          "path": ["health"]
+        },
+        "description": "Check node health status"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Miners",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://rustchain.org/api/miners",
+          "protocol": "https",
+          "host": ["rustchain", "org"],
+          "path": ["api", "miners"]
+        },
+        "description": "List active miners"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Epoch",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://rustchain.org/epoch",
+          "protocol": "https",
+          "host": ["rustchain", "org"],
+          "path": ["epoch"]
+        },
+        "description": "Get current epoch info"
+      },
+      "response": []
+    },
+    {
+      "name": "Wallet Balance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://rustchain.org/wallet/balance?wallet_id={{wallet_id}}",
+          "protocol": "https",
+          "host": ["rustchain", "org"],
+          "path": ["wallet", "balance"],
+          "query": [
+            {
+              "key": "wallet_id",
+              "value": "{{wallet_id}}"
+            }
+          ]
+        },
+        "description": "Check wallet balance"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "wallet_id",
+      "value": "RTCdefault",
+      "type": "string"
+    }
+  ]
+}
